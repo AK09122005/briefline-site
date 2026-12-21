@@ -38,24 +38,34 @@ git push -u origin main
 
 A browser window will ask you to sign in to GitHub (Git Credential Manager).
 
-## 3. Add the two secrets
+- `GCP_SA_KEY` — Google Cloud service-account JSON key for the deployer
+  `briefline-deployer@worldatlas-web-2026.iam.gserviceaccount.com` (roles:
+  Firebase Hosting Admin + Service Account Token Creator). **Already configured**
+  in this repo's GitHub secrets.
+- `CLOUDFLARE_API_TOKEN` — optional; when present the workflow also mirrors the
+  build to Cloudflare Pages (`briefline-news.pages.dev`). Without it, the mirror
+  step is skipped and Firebase still deploys.
+  Create at https://dash.cloudflare.com/profile/api-tokens →
+  **Create Token** → **Create Custom Token** →
+  `Account` → `Cloudflare Pages` → **Edit**, Account Resources: your account.
+
+## 3. Add the secrets (already done for this repo)
 
 Repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**
 
-### a) `FIREBASE_TOKEN`
+### a) `GCP_SA_KEY` (already set)
 
-Generate it on this PC once:
+Create a service account key (if you ever need to rotate it):
 
 ```powershell
-npx --yes firebase-tools@latest login:ci
+gcloud iam service-accounts keys create key.json `
+  --iam-account briefline-deployer@worldatlas-web-2026.iam.gserviceaccount.com `
+  --project worldatlas-web-2026
 ```
 
-- Sign in with the Google account that owns `worldatlas-web-2026`
-  (the same one used for AdSense / Firebase).
-- The command prints a token starting with `1//...`.
-- Copy the **whole token** and save it as the secret named `FIREBASE_TOKEN`.
+Paste the JSON contents as the secret value, then delete `key.json`.
 
-### b) `CLOUDFLARE_API_TOKEN`
+### b) `CLOUDFLARE_API_TOKEN` (optional mirror)
 
 1. Open https://dash.cloudflare.com/profile/api-tokens
 2. **Create Token** → **Create Custom Token**
@@ -72,7 +82,7 @@ npx --yes firebase-tools@latest login:ci
    - https://briefline-news.pages.dev (mirror)
 4. After that it runs automatically every ~5 minutes.
 
-## 5. Turn off the local updater (optional but recommended)
+## 5. Turn off the local updater (done)
 
 Once a manual GitHub run succeeds, stop the PC tasks so both don't deploy:
 
