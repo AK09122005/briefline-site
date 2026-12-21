@@ -2,7 +2,7 @@ name: Briefline news update
 
 # Runs entirely on GitHub's servers, so news keeps updating even when the
 # laptop is off. Every run: fetch publisher feeds -> rebuild the static site ->
-# deploy to Firebase Hosting -> mirror to Cloudflare Pages -> save archive state.
+# deploy to Firebase Hosting -> save archive state.
 on:
   schedule:
     # GitHub's minimum is 5 minutes; runs can start a few minutes late under load.
@@ -21,8 +21,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 12
-    env:
-      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
