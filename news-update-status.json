@@ -1,0 +1,23 @@
+{
+  "ranAt": "2026-12-21T14:09:15.143Z",
+  "today": "2026-12-21",
+  "newItems": 1,
+  "addedByCategory": {
+    "india": 1
+  },
+  "activeSources": 27,
+  "cachedFeeds": 5,
+  "failedSources": [],
+  "days": 2,
+  "todayStories": 48,
+  "stats": {
+    "fetched": 1860,
+    "outOfRange": 1085,
+    "invalid": 14,
+    "war": 43,
+    "filler": 4,
+    "seen": 713,
+    "images": 1649,
+    "imagesBackfilled": 0
+  }
+}

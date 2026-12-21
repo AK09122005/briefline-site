@@ -1,0 +1,15 @@
+# Generated site output (rebuilt by CI on every run)
+dist/
+
+# Local updater artifacts
+update.lock
+update.log
+update.log.1
+update-status.json
+build-summary.json
+deploy-state.json
+news-feed-cache.json
+
+# Tooling
+node_modules/
+.wrangler/

@@ -1,0 +1,14 @@
+{
+  "name": "briefline-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Briefline — a standalone, date-wise daily news briefing from established publishers (no war coverage, no repeats), deployed to Firebase Hosting.",
+  "scripts": {
+    "fetch": "node fetch-news.mjs",
+    "build": "node build-site.mjs",
+    "deploy": "node deploy-firebase.mjs",
+    "update": "node update-site.mjs",
+    "force": "node update-site.mjs --force"
+  }
+}
