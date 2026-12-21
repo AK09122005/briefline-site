@@ -6,7 +6,8 @@ name: Briefline news update
 on:
   schedule:
     # GitHub's minimum is 5 minutes; runs can start a few minutes late under load.
-    - cron: '*/5 * * * *'
+    # Offset minute avoids the congested :00/:05 boundaries.
+    - cron: '2-57/5 * * * *'
   workflow_dispatch:
 
 # Never let two runs overlap (they would fight over the archive commit).
