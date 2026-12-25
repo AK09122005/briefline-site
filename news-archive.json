@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updatedAt": "2026-12-25T15:22:38.975Z",
+	"updatedAt": "2026-12-25T20:44:55.238Z",
 	"days": {
 		"2026-12-20": {
 			"date": "2026-12-20",
@@ -3321,7 +3321,7 @@
 		"2026-12-25": {
 			"date": "2026-12-25",
 			"label": "Friday, 25 December 2026",
-			"updatedAt": "2026-12-25T15:22:38.975Z",
+			"updatedAt": "2026-12-25T20:44:55.238Z",
 			"items": [
 				{
 					"id": "c9755a32d9fc",
@@ -3391,7 +3391,7 @@
 					"date": "2026-12-25",
 					"time": "20:43",
 					"excerpt": "Several other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills",
-					"image": "https://th-i.thgim.com/public/incoming/5ijgc8/article71856204.ece/alternates/LANDSCAPE_1200/IMG_BLINK_-_23_03_2019_-_2_1_OVC348BD.jpg"
+					"image": "https://th-i.thgim.com/public/incoming/lko5uu/article71857340.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-25%20223338.png"
 				},
 				{
 					"id": "ced6808fdddf",
@@ -3405,7 +3405,7 @@
 					"date": "2026-12-25",
 					"time": "20:40",
 					"excerpt": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57ca/live/a09b1520-006d-11f2-b462-6bbda1ac84cb.jpg"
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d20/live/903105e0-008c-11f2-b462-6bbda1ac84cb.jpg"
 				},
 				{
 					"id": "213c048f6af4",
@@ -3515,7 +3515,7 @@
 					"date": "2026-12-25",
 					"time": "19:58",
 					"excerpt": "The Goa police said a special team from Tamil Nadu, formed to catch the accused, will arrive in Goa on December 26 to take him into custody.",
-					"image": "https://c.ndtvimg.com/2026-12/lvxnhbey3_coimbatore-techie-swathi-sanjay_625x300_25_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+					"image": "https://c.ndtvimg.com/2026-12/v6a6yn7n9_coimbatore_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
 				},
 				{
 					"id": "435affc3e621",
@@ -3557,7 +3557,7 @@
 					"date": "2026-12-25",
 					"time": "19:36",
 					"excerpt": "A top official of Goa Police confirmed to HT that Sanjay has been detained by the special team from Tamil Nadu in association with the Goa Police team.",
-					"image": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/PTI05-09-2026-000061B-0_1784187152598_178418718060_1798207540782_m4YZ_1798207540956_BPAx_394f4580-1165-43bb-8797-24639561aa85_5989.jpg"
+					"image": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/Image_1798214434375_FfnW_1798214440628_jknP_0f43ece5-96a7-44d3-ac4b-6186cac582a5_3aV4.jpg"
 				},
 				{
 					"id": "69d95d13f53c",
@@ -3929,6 +3929,205 @@
 					"time": "07:00",
 					"excerpt": "",
 					"image": "https://images.indianexpress.com/2026/12/hacker.jpg"
+				}
+			]
+		},
+		"2026-12-26": {
+			"date": "2026-12-26",
+			"label": "Saturday, 26 December 2026",
+			"updatedAt": "2026-12-25T20:44:55.238Z",
+			"items": [
+				{
+					"id": "e7115f7b1bc0",
+					"title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+					"url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+					"source": "physorg",
+					"sourceName": "Phys.org",
+					"category": "science",
+					"categoryName": "Science & Environment",
+					"publishedAt": "2026-12-25T20:20:01.000Z",
+					"date": "2026-12-26",
+					"time": "01:50",
+					"excerpt": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives…"
+				},
+				{
+					"id": "2ae891f65415",
+					"title": "Al Jazeera Slams Pakistan Ban As \"Serious Escalation\"",
+					"url": "https://ndtv.com/world-news/al-jazeera-slams-pakistan-ban-as-serious-escalation-12513446",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T20:04:10.000Z",
+					"date": "2026-12-26",
+					"time": "01:34",
+					"excerpt": "The Qatari broadcaster said it \"strongly condemns the decision\", which it described as a \"serious escalation that undermines press freedom and the independence of journalism\".",
+					"image": "https://i.ndtvimg.com/i/2015-04/al-jazeera-650-logo_650x400_81429699427.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "c65bfdd2870a",
+					"title": "Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration",
+					"url": "https://thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-25T19:45:40.000Z",
+					"date": "2026-12-26",
+					"time": "01:15",
+					"excerpt": "Federal police and local law enforcement officials have arrested at least three individuals; suspects were ‘very well organised’ and had been planning the attacks on govt. buildings, the Brasília…",
+					"image": "https://th-i.thgim.com/public/incoming/kh43hk/article71857142.ece/alternates/LANDSCAPE_1200/2026-12-23T193759Z_1167755996_RC2UDPAWXHLT_RTRMADP_3_BRAZIL-POLITICS.JPG"
+				},
+				{
+					"id": "9f78fcf9cc05",
+					"title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
+					"url": "https://thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T19:32:15.000Z",
+					"date": "2026-12-26",
+					"time": "01:02",
+					"excerpt": "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains",
+					"image": "https://th-i.thgim.com/public/incoming/1nxt16/article71855876.ece/alternates/LANDSCAPE_1200/20261219231L.jpg"
+				},
+				{
+					"id": "3378a481c551",
+					"title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+					"url": "https://bbc.co.uk/news/articles/c3ewwx2r91eko",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-25T19:26:38.000Z",
+					"date": "2026-12-26",
+					"time": "00:56",
+					"excerpt": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
+				},
+				{
+					"id": "92bea6129f3a",
+					"title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+					"url": "https://bbc.co.uk/news/videos/c5zjjde47nwno",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-25T19:25:43.000Z",
+					"date": "2026-12-26",
+					"time": "00:55",
+					"excerpt": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg"
+				},
+				{
+					"id": "4c5106d032b8",
+					"title": "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur",
+					"url": "https://ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T19:24:38.000Z",
+					"date": "2026-12-26",
+					"time": "00:54",
+					"excerpt": "People have also been urged to take the weather warning seriously and follow the directions issued by the authorities in case of any emergency.",
+					"image": "https://c.ndtvimg.com/2021-10/7o8ln6v_himachal-pradesh-snawfall-dhankhar-village-of-lahaulspiti-districtani-_625x300_18_October_21.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "9032a4c31bef",
+					"title": "BIS issues new standard for kids' plastic products",
+					"url": "https://economictimes.indiatimes.com/news/india/bis-bans-bpa-and-pvc-in-new-standard-for-childrens-plastic-feeding-products/articleshow/137048731.cms",
+					"source": "economictimes",
+					"sourceName": "The Economic Times",
+					"category": "business",
+					"categoryName": "Business & Economy",
+					"publishedAt": "2026-12-25T19:24:29.000Z",
+					"date": "2026-12-26",
+					"time": "00:54",
+					"excerpt": ""
+				},
+				{
+					"id": "4a6ccf2e7f99",
+					"title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+					"url": "https://thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T19:22:16.000Z",
+					"date": "2026-12-26",
+					"time": "00:52",
+					"excerpt": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and…",
+					"image": "https://th-i.thgim.com/public/incoming/e7mlpc/article71856863.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%207.07.08%20PM.jpeg"
+				},
+				{
+					"id": "74de079ea979",
+					"title": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
+					"url": "https://thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T19:20:12.000Z",
+					"date": "2026-12-26",
+					"time": "00:50",
+					"excerpt": "The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journey more comfortable",
+					"image": "https://th-i.thgim.com/public/incoming/yji9r6/article71857435.ece/alternates/LANDSCAPE_1200/20261225087L.jpg"
+				},
+				{
+					"id": "28fe0c663afe",
+					"title": "Beyond Hormuz: India’s push for energy security",
+					"url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-invests-1-lakh-crore-in-offshore-energy-and-compressed-biogas-to-boost-energy-security/articleshow/137048423.cms",
+					"source": "economictimes",
+					"sourceName": "The Economic Times",
+					"category": "business",
+					"categoryName": "Business & Economy",
+					"publishedAt": "2026-12-25T18:59:48.000Z",
+					"date": "2026-12-26",
+					"time": "00:29",
+					"excerpt": ""
+				},
+				{
+					"id": "d19fb8fb385e",
+					"title": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message",
+					"url": "https://ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T18:57:55.000Z",
+					"date": "2026-12-26",
+					"time": "00:27",
+					"excerpt": "Trump's latest remark focusses heavily on urban law enforcement and immigration controls.",
+					"image": "https://c.ndtvimg.com/2026-12/azik10fr4_trump-christmas-eve-afp_625x300_25_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "d47cde7ce4da",
+					"title": "Brighter night lights in the neighborhood linked to faster brain aging",
+					"url": "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html",
+					"source": "medicalxpress",
+					"sourceName": "Medical Xpress",
+					"category": "health",
+					"categoryName": "Health",
+					"publishedAt": "2026-12-25T18:40:01.000Z",
+					"date": "2026-12-26",
+					"time": "00:10",
+					"excerpt": "Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a…"
+				},
+				{
+					"id": "39aa4a0db423",
+					"title": "Strictly Come Dancing crowns its Christmas champions",
+					"url": "https://bbc.co.uk/news/articles/cqn4ekpk9kk1o",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-25T18:38:38.000Z",
+					"date": "2026-12-26",
+					"time": "00:08",
+					"excerpt": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg"
 				}
 			]
 		}
