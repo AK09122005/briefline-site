@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updatedAt": "2026-12-26T18:29:20.981Z",
+	"updatedAt": "2026-12-26T22:20:43.652Z",
 	"days": {
 		"2026-12-20": {
 			"date": "2026-12-20",
@@ -3935,7 +3935,7 @@
 		"2026-12-26": {
 			"date": "2026-12-26",
 			"label": "Saturday, 26 December 2026",
-			"updatedAt": "2026-12-26T18:29:20.981Z",
+			"updatedAt": "2026-12-26T22:20:43.652Z",
 			"items": [
 				{
 					"id": "9a5d2cab1cca",
@@ -4484,6 +4484,215 @@
 					"date": "2026-12-26",
 					"time": "00:10",
 					"excerpt": "Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a…"
+				}
+			]
+		},
+		"2026-12-27": {
+			"date": "2026-12-27",
+			"label": "Sunday, 27 December 2026",
+			"updatedAt": "2026-12-26T22:20:43.652Z",
+			"items": [
+				{
+					"id": "feada6ccf054",
+					"title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+					"url": "https://bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-26T22:00:02.000Z",
+					"date": "2026-12-27",
+					"time": "03:30",
+					"excerpt": "How Newcastle and Man City players rated following their Premier League match.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0fcd/live/699a5180-0171-11f2-b118-b398feeac5c9.jpg"
+				},
+				{
+					"id": "2069ec6abd14",
+					"title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
+					"url": "https://thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-26T21:42:31.000Z",
+					"date": "2026-12-27",
+					"time": "03:12",
+					"excerpt": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually"
+				},
+				{
+					"id": "bdd69350709f",
+					"title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+					"url": "https://bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-26T21:16:32.000Z",
+					"date": "2026-12-27",
+					"time": "02:46",
+					"excerpt": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
+				},
+				{
+					"id": "6a11274c2839",
+					"title": "Brazil swelters under intense Christmas Day heat wave",
+					"url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+					"source": "physorg",
+					"sourceName": "Phys.org",
+					"category": "science",
+					"categoryName": "Science & Environment",
+					"publishedAt": "2026-12-26T21:10:01.000Z",
+					"date": "2026-12-27",
+					"time": "02:40",
+					"excerpt": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings."
+				},
+				{
+					"id": "e08bbaddf6d2",
+					"title": "Ebola death toll in DR Congo tops 7,000",
+					"url": "https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html",
+					"source": "medicalxpress",
+					"sourceName": "Medical Xpress",
+					"category": "health",
+					"categoryName": "Health",
+					"publishedAt": "2026-12-26T20:54:49.000Z",
+					"date": "2026-12-27",
+					"time": "02:24",
+					"excerpt": "The Ebola epidemic striking the Democratic Republic of Congo has killed more than 7,000 people out of nearly 14,000 confirmed cases, according to the latest data from local health authorities…"
+				},
+				{
+					"id": "0c9cade48860",
+					"title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+					"url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+					"source": "physorg",
+					"sourceName": "Phys.org",
+					"category": "science",
+					"categoryName": "Science & Environment",
+					"publishedAt": "2026-12-26T20:52:43.000Z",
+					"date": "2026-12-27",
+					"time": "02:22",
+					"excerpt": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon."
+				},
+				{
+					"id": "445e11172ff1",
+					"title": "Astronauts to take second spacewalk to replace ISS cooling pump",
+					"url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+					"source": "physorg",
+					"sourceName": "Phys.org",
+					"category": "science",
+					"categoryName": "Science & Environment",
+					"publishedAt": "2026-12-26T20:52:03.000Z",
+					"date": "2026-12-27",
+					"time": "02:22",
+					"excerpt": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory."
+				},
+				{
+					"id": "eb9c34ccc8ce",
+					"title": "Man, daughter drown in Wayanad river",
+					"url": "https://thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-26T20:51:06.000Z",
+					"date": "2026-12-27",
+					"time": "02:21",
+					"excerpt": ""
+				},
+				{
+					"id": "6fb9a0f843ce",
+					"title": "Watch: Landslide captured on CCTV in Indonesia",
+					"url": "https://bbc.co.uk/news/videos/c32lldq57wppo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-26T20:33:37.000Z",
+					"date": "2026-12-27",
+					"time": "02:03",
+					"excerpt": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg"
+				},
+				{
+					"id": "f3c42065b624",
+					"title": "The referee 'panicked' - Iraola critical over Hull equaliser",
+					"url": "https://bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-26T20:22:07.000Z",
+					"date": "2026-12-27",
+					"time": "01:52",
+					"excerpt": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg"
+				},
+				{
+					"id": "b6b945e714db",
+					"title": "Your biological age could change by years between breakfast and bedtime",
+					"url": "https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html",
+					"source": "medicalxpress",
+					"sourceName": "Medical Xpress",
+					"category": "health",
+					"categoryName": "Health",
+					"publishedAt": "2026-12-26T20:20:01.000Z",
+					"date": "2026-12-27",
+					"time": "01:50",
+					"excerpt": "Aging clocks that estimate a person's biological age based on what the chemical tags on DNA look like or which genes are active in the body mostly rely on samples to make those estimates. Throughout…"
+				},
+				{
+					"id": "99439c5357fa",
+					"title": "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener",
+					"url": "https://thehindu.com/sport/cricket/saw-vs-indw-1st-t20i-shafali-powers-india-to-five-wicket-win-in-series-opener/article71860236.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-26T20:00:52.000Z",
+					"date": "2026-12-27",
+					"time": "01:30",
+					"excerpt": "Shafali, initially content to play second fiddle, gradually opened up",
+					"image": "https://th-i.thgim.com/public/incoming/4iw4i9/article71860239.ece/alternates/LANDSCAPE_1200/HafPR2EacAAlnZ2.jpg"
+				},
+				{
+					"id": "de21cfb36402",
+					"title": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
+					"url": "https://thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-26T19:07:14.000Z",
+					"date": "2026-12-27",
+					"time": "00:37",
+					"excerpt": "All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis and implementation of necessary security measures"
+				},
+				{
+					"id": "c6c389ed953d",
+					"title": "US Man Escapes From Police Van In Tamil Nadu, Caught After Drone Search",
+					"url": "https://ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-26T18:44:44.000Z",
+					"date": "2026-12-27",
+					"time": "00:14",
+					"excerpt": "The accused, Lucifer Avery Lever, a native of Mississippi in the United States, managed to flee when the police escort team stopped at a petrol bunk at Pali near Ulundurpet.",
+					"image": "https://c.ndtvimg.com/2026-12/eunt87fhe_lucifer-avery-lever_625x300_27_December_26.jpeg"
+				},
+				{
+					"id": "32a0c12ce4ae",
+					"title": "HT Interview | Congress poll promises will have legal backing, AAP's Punjab rule to be probed: Pargat Singh",
+					"url": "https://hindustantimes.com/india-news/ht-interview-congress-poll-guarantees-will-be-legally-binding-says-pargat-singh-101798309800993.html",
+					"source": "hindustantimes",
+					"sourceName": "Hindustan Times",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-26T18:39:17.000Z",
+					"date": "2026-12-27",
+					"time": "00:09",
+					"excerpt": "Pargat Singh, 61, outlined his party’s vision for Punjab and took aim at both the ruling Aam Aadmi Party and Shiromani Akali Dal-BJP alliance. Read excerpts",
+					"image": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/State-Congress-chief-Pargat-Singh_1798310180880_IYmp_1798310181276_XfYN_9edbd9be-e92c-43b4-8ae7-e57c6333ed57_oE9A.jpg"
 				}
 			]
 		}
