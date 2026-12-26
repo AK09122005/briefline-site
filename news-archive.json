@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updatedAt": "2026-12-25T20:44:55.238Z",
+	"updatedAt": "2026-12-26T00:40:39.363Z",
 	"days": {
 		"2026-12-20": {
 			"date": "2026-12-20",
@@ -3321,7 +3321,7 @@
 		"2026-12-25": {
 			"date": "2026-12-25",
 			"label": "Friday, 25 December 2026",
-			"updatedAt": "2026-12-25T20:44:55.238Z",
+			"updatedAt": "2026-12-26T00:40:39.363Z",
 			"items": [
 				{
 					"id": "c9755a32d9fc",
@@ -3935,8 +3935,159 @@
 		"2026-12-26": {
 			"date": "2026-12-26",
 			"label": "Saturday, 26 December 2026",
-			"updatedAt": "2026-12-25T20:44:55.238Z",
+			"updatedAt": "2026-12-26T00:40:39.363Z",
 			"items": [
+				{
+					"id": "b3d128999b2c",
+					"title": "German voice actors who fear being dubbed out of existence by AI",
+					"url": "https://bbc.co.uk/news/articles/c3rrr5gdreveo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "technology",
+					"categoryName": "Technology",
+					"publishedAt": "2026-12-26T00:15:05.000Z",
+					"date": "2026-12-26",
+					"time": "05:45",
+					"excerpt": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg"
+				},
+				{
+					"id": "664acaaf88a7",
+					"title": "Congress takes organisation beyond block level in Haryana for the first time",
+					"url": "https://thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-26T00:11:02.000Z",
+					"date": "2026-12-26",
+					"time": "05:41",
+					"excerpt": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+					"image": "https://th-i.thgim.com/public/incoming/oa93yh/article71858311.ece/alternates/LANDSCAPE_1200/Screenshot%202026-03-13%20230500.png"
+				},
+				{
+					"id": "6934a59c4fc5",
+					"title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+					"url": "https://bbc.co.uk/news/articles/cqvggmdy33ryo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-26T00:07:34.000Z",
+					"date": "2026-12-26",
+					"time": "05:37",
+					"excerpt": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg"
+				},
+				{
+					"id": "78b215258cba",
+					"title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+					"url": "https://bbc.co.uk/news/articles/cm5ynw5gn9wgo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-26T00:00:55.000Z",
+					"date": "2026-12-26",
+					"time": "05:30",
+					"excerpt": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg"
+				},
+				{
+					"id": "055de11c3ffa",
+					"title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+					"url": "https://bbc.co.uk/news/articles/cq4ggljrrd01o",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-26T00:00:32.000Z",
+					"date": "2026-12-26",
+					"time": "05:30",
+					"excerpt": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"
+				},
+				{
+					"id": "261171ca5f81",
+					"title": "Auto sector set for another record year",
+					"url": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/auto-companies-riding-high-set-to-cross-new-milestones-in-2026/articleshow/137048239.cms",
+					"source": "economictimes",
+					"sourceName": "The Economic Times",
+					"category": "business",
+					"categoryName": "Business & Economy",
+					"publishedAt": "2026-12-26T00:00:00.000Z",
+					"date": "2026-12-26",
+					"time": "05:30",
+					"excerpt": ""
+				},
+				{
+					"id": "747bcff64c87",
+					"title": "Man Shot Dead In Patna, Probe Underway",
+					"url": "https://ndtv.com/india-news/man-shot-dead-in-patna-probe-underway-12513517",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T23:02:56.000Z",
+					"date": "2026-12-26",
+					"time": "04:32",
+					"excerpt": "SP Prakash added that preliminary information suggests a previous dispute and that the individuals involved in the dispute may have carried out the attack.",
+					"image": "https://c.ndtvimg.com/2025-07/6ccdr44k_patna-police_625x300_19_July_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "65a868f7edab",
+					"title": "UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder",
+					"url": "https://ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T21:49:14.000Z",
+					"date": "2026-12-26",
+					"time": "03:19",
+					"excerpt": "According to police, the bodies were discovered on Thursday morning, with the post-mortem reports indicating that both the woman and child died due to strangulation.",
+					"image": "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "13f003c93539",
+					"title": "National women’s hockey championship: Odisha and Punjab in title clash",
+					"url": "https://thehindu.com/sport/hockey/national-womens-hockey-championship-odisha-and-punjab-in-title-clash/article71857591.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-25T21:37:54.000Z",
+					"date": "2026-12-26",
+					"time": "03:07",
+					"excerpt": "Punjab defeated Madhya Pradesh 2-0 in the other semifinal"
+				},
+				{
+					"id": "0c578dc756a9",
+					"title": "Sahaja downs Shrivalli, makes the semifinals",
+					"url": "https://thehindu.com/sport/tennis/sahaja-downs-shrivalli-makes-the-semifinals/article71857590.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-25T21:34:23.000Z",
+					"date": "2026-12-26",
+					"time": "03:04",
+					"excerpt": "Sahaja, seeded fifth, won 7-6(5), 6-1 in two hours and six minutes to set up a last-four clash with eighth-seeded German Franziska Sziedat."
+				},
+				{
+					"id": "f9eecda8ee32",
+					"title": "After Gukesh's title heartbreak, Indian stars eye redemption at World Rapid and Blitz",
+					"url": "https://thehindu.com/sport/after-gukeshs-title-heartbreak-indian-stars-eye-redemption-at-world-rapid-and-blitz/article71857448.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-25T21:10:05.000Z",
+					"date": "2026-12-26",
+					"time": "02:40",
+					"excerpt": "With a formidable presence in both sections, India will have plenty to play for, with Arjun Erigaisi, R. Praggnanandhaa, D. Harika and Koneru Humpy among the leading medal hopefuls, while R. Vaishali…",
+					"image": "https://th-i.thgim.com/public/incoming/11tl42/article71857456.ece/alternates/LANDSCAPE_1200/55317026600_72b9573c56_o.jpg"
+				},
 				{
 					"id": "e7115f7b1bc0",
 					"title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
@@ -3963,6 +4114,20 @@
 					"time": "01:34",
 					"excerpt": "The Qatari broadcaster said it \"strongly condemns the decision\", which it described as a \"serious escalation that undermines press freedom and the independence of journalism\".",
 					"image": "https://i.ndtvimg.com/i/2015-04/al-jazeera-650-logo_650x400_81429699427.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "40734fcba6dd",
+					"title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+					"url": "https://thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-25T19:51:22.000Z",
+					"date": "2026-12-26",
+					"time": "01:21",
+					"excerpt": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20…",
+					"image": "https://th-i.thgim.com/public/incoming/r2i7bm/article71857439.ece/alternates/LANDSCAPE_1200/18-KASHMIR%20BELIEF%20RAMADAN-SGR-20-02-2026.JPG"
 				},
 				{
 					"id": "c65bfdd2870a",
@@ -3993,48 +4158,6 @@
 					"image": "https://th-i.thgim.com/public/incoming/1nxt16/article71855876.ece/alternates/LANDSCAPE_1200/20261219231L.jpg"
 				},
 				{
-					"id": "3378a481c551",
-					"title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-					"url": "https://bbc.co.uk/news/articles/c3ewwx2r91eko",
-					"source": "bbc",
-					"sourceName": "BBC News",
-					"category": "world",
-					"categoryName": "World",
-					"publishedAt": "2026-12-25T19:26:38.000Z",
-					"date": "2026-12-26",
-					"time": "00:56",
-					"excerpt": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
-				},
-				{
-					"id": "92bea6129f3a",
-					"title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
-					"url": "https://bbc.co.uk/news/videos/c5zjjde47nwno",
-					"source": "bbc",
-					"sourceName": "BBC News",
-					"category": "world",
-					"categoryName": "World",
-					"publishedAt": "2026-12-25T19:25:43.000Z",
-					"date": "2026-12-26",
-					"time": "00:55",
-					"excerpt": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
-					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg"
-				},
-				{
-					"id": "4c5106d032b8",
-					"title": "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur",
-					"url": "https://ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423",
-					"source": "ndtv",
-					"sourceName": "NDTV",
-					"category": "india",
-					"categoryName": "India",
-					"publishedAt": "2026-12-25T19:24:38.000Z",
-					"date": "2026-12-26",
-					"time": "00:54",
-					"excerpt": "People have also been urged to take the weather warning seriously and follow the directions issued by the authorities in case of any emergency.",
-					"image": "https://c.ndtvimg.com/2021-10/7o8ln6v_himachal-pradesh-snawfall-dhankhar-village-of-lahaulspiti-districtani-_625x300_18_October_21.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
-				},
-				{
 					"id": "9032a4c31bef",
 					"title": "BIS issues new standard for kids' plastic products",
 					"url": "https://economictimes.indiatimes.com/news/india/bis-bans-bpa-and-pvc-in-new-standard-for-childrens-plastic-feeding-products/articleshow/137048731.cms",
@@ -4046,34 +4169,6 @@
 					"date": "2026-12-26",
 					"time": "00:54",
 					"excerpt": ""
-				},
-				{
-					"id": "4a6ccf2e7f99",
-					"title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-					"url": "https://thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-					"source": "thehindu",
-					"sourceName": "The Hindu",
-					"category": "india",
-					"categoryName": "India",
-					"publishedAt": "2026-12-25T19:22:16.000Z",
-					"date": "2026-12-26",
-					"time": "00:52",
-					"excerpt": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and…",
-					"image": "https://th-i.thgim.com/public/incoming/e7mlpc/article71856863.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%207.07.08%20PM.jpeg"
-				},
-				{
-					"id": "74de079ea979",
-					"title": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
-					"url": "https://thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
-					"source": "thehindu",
-					"sourceName": "The Hindu",
-					"category": "india",
-					"categoryName": "India",
-					"publishedAt": "2026-12-25T19:20:12.000Z",
-					"date": "2026-12-26",
-					"time": "00:50",
-					"excerpt": "The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journey more comfortable",
-					"image": "https://th-i.thgim.com/public/incoming/yji9r6/article71857435.ece/alternates/LANDSCAPE_1200/20261225087L.jpg"
 				},
 				{
 					"id": "28fe0c663afe",
@@ -4089,20 +4184,6 @@
 					"excerpt": ""
 				},
 				{
-					"id": "d19fb8fb385e",
-					"title": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message",
-					"url": "https://ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398",
-					"source": "ndtv",
-					"sourceName": "NDTV",
-					"category": "india",
-					"categoryName": "India",
-					"publishedAt": "2026-12-25T18:57:55.000Z",
-					"date": "2026-12-26",
-					"time": "00:27",
-					"excerpt": "Trump's latest remark focusses heavily on urban law enforcement and immigration controls.",
-					"image": "https://c.ndtvimg.com/2026-12/azik10fr4_trump-christmas-eve-afp_625x300_25_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720"
-				},
-				{
 					"id": "d47cde7ce4da",
 					"title": "Brighter night lights in the neighborhood linked to faster brain aging",
 					"url": "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html",
@@ -4114,20 +4195,6 @@
 					"date": "2026-12-26",
 					"time": "00:10",
 					"excerpt": "Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a…"
-				},
-				{
-					"id": "39aa4a0db423",
-					"title": "Strictly Come Dancing crowns its Christmas champions",
-					"url": "https://bbc.co.uk/news/articles/cqn4ekpk9kk1o",
-					"source": "bbc",
-					"sourceName": "BBC News",
-					"category": "world",
-					"categoryName": "World",
-					"publishedAt": "2026-12-25T18:38:38.000Z",
-					"date": "2026-12-26",
-					"time": "00:08",
-					"excerpt": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg"
 				}
 			]
 		}
