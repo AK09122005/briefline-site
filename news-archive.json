@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updatedAt": "2026-12-27T14:57:31.641Z",
+	"updatedAt": "2026-12-27T19:35:54.394Z",
 	"days": {
 		"2026-12-20": {
 			"date": "2026-12-20",
@@ -4518,8 +4518,22 @@
 		"2026-12-27": {
 			"date": "2026-12-27",
 			"label": "Sunday, 27 December 2026",
-			"updatedAt": "2026-12-27T14:57:31.641Z",
+			"updatedAt": "2026-12-27T19:35:54.394Z",
 			"items": [
+				{
+					"id": "04c414763eea",
+					"title": "Does borderline cholesterol mean a risk of heart disease?",
+					"url": "https://thehindu.com/sci-tech/health/does-borderline-cholesterol-mean-a-risk-of-heart-disease/article71840853.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "health",
+					"categoryName": "Health",
+					"publishedAt": "2026-12-27T15:02:49.000Z",
+					"date": "2026-12-27",
+					"time": "20:32",
+					"excerpt": "Nearly nine in 10 Indian adults have at least one abnormal lipid level, with low good cholesterol being the most common; cardiologists explain how overall risk guides treatment",
+					"image": "https://th-i.thgim.com/public/incoming/2gpq0i/article71840850.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UA85D75M9_R1549726563_1_f2d79535-1d92-49c2-904a-7267cb104582.jpg"
+				},
 				{
 					"id": "5ec69a9013bf",
 					"title": "Wayanad in Keralam gears up for 20-day floral extravaganza",
@@ -4658,7 +4672,7 @@
 					"date": "2026-12-27",
 					"time": "19:49",
 					"excerpt": "Assistant commissioner of police (ACP) Prateek Singh said investigators had found links between the couple and two NGOs",
-					"image": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/logo/The-couple--residents-of-Cleburne-in-Texas--United_1798381150862_Ro2r.jpg"
+					"image": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/The-couple--residents-of-Cleburne-in-Texas--United_1798381150862_Ro2r.jpg"
 				},
 				{
 					"id": "9535786a00b6",
@@ -5100,6 +5114,234 @@
 					"date": "2026-12-27",
 					"time": "01:50",
 					"excerpt": "Aging clocks that estimate a person's biological age based on what the chemical tags on DNA look like or which genes are active in the body mostly rely on samples to make those estimates. Throughout…"
+				}
+			]
+		},
+		"2026-12-28": {
+			"date": "2026-12-28",
+			"label": "Monday, 28 December 2026",
+			"updatedAt": "2026-12-27T19:35:54.394Z",
+			"items": [
+				{
+					"id": "4703e8822f77",
+					"title": "Watch extended Sportscene highlights of Sunday's Edinburgh derby",
+					"url": "https://bbc.co.uk/iplayer/episode/m00361z4",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-27T19:45:10.000Z",
+					"date": "2026-12-28",
+					"time": "01:15",
+					"excerpt": "Extended highlights of the Edinburgh derby as Hearts host rivals Hibernian.",
+					"image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwb07c.jpg"
+				},
+				{
+					"id": "8e148deab7fa",
+					"title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+					"url": "https://thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-27T19:30:46.000Z",
+					"date": "2026-12-28",
+					"time": "01:00",
+					"excerpt": "He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa after chairing a review meeting on the preparations for Makaravilakku",
+					"image": "https://th-i.thgim.com/public/incoming/399wkb/article71862758.ece/alternates/LANDSCAPE_1200/K.-Jayakumar-taG5IF632VV.3.jpg.jpg"
+				},
+				{
+					"id": "9c7b32284db1",
+					"title": "Two police motorcyclists seriously injured in M40 crash",
+					"url": "https://bbc.co.uk/news/articles/cm4gg7p8y42yo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-27T19:30:25.000Z",
+					"date": "2026-12-28",
+					"time": "01:00",
+					"excerpt": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png"
+				},
+				{
+					"id": "d53924dd4558",
+					"title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+					"url": "https://bbc.co.uk/news/articles/cw2447qzr0vro",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "world",
+					"categoryName": "World",
+					"publishedAt": "2026-12-27T19:30:03.000Z",
+					"date": "2026-12-28",
+					"time": "01:00",
+					"excerpt": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg"
+				},
+				{
+					"id": "3bb81b094fb7",
+					"title": "Tigers ransack Bath to storm back to top of Prem",
+					"url": "https://bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-27T19:25:47.000Z",
+					"date": "2026-12-28",
+					"time": "00:55",
+					"excerpt": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cc58/live/fd3fff00-0222-11f2-95a2-991ff9b98ab0.jpg"
+				},
+				{
+					"id": "75c6a686ae70",
+					"title": "Demand for four-lane road linking NH 66 Bypass with Infopark in Kochi gathers momentum",
+					"url": "https://thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-27T19:19:14.000Z",
+					"date": "2026-12-28",
+					"time": "00:49",
+					"excerpt": "RACO to organise an agitation in coordination with landowners and others to apprise the agencies concerned of the need to take the two east-west road projects forward; ₹412-crore project cost likely…",
+					"image": "https://th-i.thgim.com/public/incoming/mj1bta/article71862683.ece/alternates/LANDSCAPE_1200/Road02.jpg"
+				},
+				{
+					"id": "c1325a1eeec8",
+					"title": "Pochettino 'so happy' with win over Forest",
+					"url": "https://bbc.co.uk/sport/football/videos/cwr775eg352lo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-27T19:14:52.000Z",
+					"date": "2026-12-28",
+					"time": "00:44",
+					"excerpt": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg"
+				},
+				{
+					"id": "f67eecfbd04e",
+					"title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+					"url": "https://bbc.co.uk/news/videos/cm700qxlwqylo",
+					"source": "bbc",
+					"sourceName": "BBC News",
+					"category": "science",
+					"categoryName": "Science & Environment",
+					"publishedAt": "2026-12-27T19:07:14.000Z",
+					"date": "2026-12-28",
+					"time": "00:37",
+					"excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+				},
+				{
+					"id": "e4a08de52d0f",
+					"title": "ECB rules end interest-free funding for MNC arms",
+					"url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/mnc-arms-lose-access-to-interest-free-parent-funding-under-new-ecb-rules/articleshow/137090329.cms",
+					"source": "economictimes",
+					"sourceName": "The Economic Times",
+					"category": "business",
+					"categoryName": "Business & Economy",
+					"publishedAt": "2026-12-27T18:58:25.000Z",
+					"date": "2026-12-28",
+					"time": "00:28",
+					"excerpt": ""
+				},
+				{
+					"id": "79e9e306775b",
+					"title": "'Attending Parliament Not An Emergency': High Court Quashes Punjab MP Amritpal Singh's Parole Order",
+					"url": "https://ndtv.com/india-news/punjab-and-haryana-hc-quashes-amritpal-singhs-custody-parole-bars-him-from-attending-parliament-session-12519137",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-27T18:53:59.000Z",
+					"date": "2026-12-28",
+					"time": "00:23",
+					"excerpt": "Court sets aside Amritsar court order allowing Khadoor Sahib MP to attend Winter Session from December 28-30; questions reversal of earlier decision without change in circumstances",
+					"image": "https://c.ndtvimg.com/2026-11/cd6ljf2g_amritpal-singh_625x300_22_November_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "84f4b221746b",
+					"title": "K. Jayakumar wore many hats with elan",
+					"url": "https://thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-27T18:53:16.000Z",
+					"date": "2026-12-28",
+					"time": "00:23",
+					"excerpt": "Jayakumar was familiar to the people of Keralam not just as a senior bureaucrat, but also as a gifted writer, lyricist and artist and an able institution builder",
+					"image": "https://th-i.thgim.com/public/incoming/sg42mr/article71862941.ece/alternates/LANDSCAPE_1200/K%20Jayakumar%20IAS.jpg"
+				},
+				{
+					"id": "48cc71fe2f27",
+					"title": "The road is longer for small finance banks",
+					"url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/the-road-is-longer-for-small-finance-banks-to-make-it-big/articleshow/137090201.cms",
+					"source": "economictimes",
+					"sourceName": "The Economic Times",
+					"category": "business",
+					"categoryName": "Business & Economy",
+					"publishedAt": "2026-12-27T18:46:14.000Z",
+					"date": "2026-12-28",
+					"time": "00:16",
+					"excerpt": "Kolkata: Small finance banks (SFBs) are entering 2027 with a renewed focus on scaling up their balance sheets and diversifying loan portfolios, as tighter eligibility norms prescribed by the Reserve…"
+				},
+				{
+					"id": "6dbf67cba261",
+					"title": "PM Modi Calls Chief Secretaries' Meet \"Fruitful\", Lists Roadmap For Viksit Bharat",
+					"url": "https://ndtv.com/india-news/pm-modi-calls-chief-secretaries-meet-fruitful-lists-roadmap-for-viksit-bharat-12519066",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-27T18:38:36.000Z",
+					"date": "2026-12-28",
+					"time": "00:08",
+					"excerpt": "The Prime Minister said the conference took up faster infrastructure development and the building of world-class tourism destinations in the states.",
+					"image": "https://c.ndtvimg.com/2026-12/dmo4atuuq_narendra-modi_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "d2d5d76f0c4e",
+					"title": "Piramal Fin growth targets well in hand: MD",
+					"url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/piramal-finance-growth-targets-well-in-hand-says-ceo-jairam-sridharan/articleshow/137089875.cms",
+					"source": "economictimes",
+					"sourceName": "The Economic Times",
+					"category": "business",
+					"categoryName": "Business & Economy",
+					"publishedAt": "2026-12-27T18:36:02.000Z",
+					"date": "2026-12-28",
+					"time": "00:06",
+					"excerpt": ""
+				},
+				{
+					"id": "2bcd8f0cb204",
+					"title": "India vs Sri Lanka third T20I: Men in Blue cap memorable 2026 with a clean sweep",
+					"url": "https://thehindu.com/sport/cricket/india-sweep-t20i-series-3-0-after-17-run-win-in-final-match-against-sri-lanka/article71862840.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "sports",
+					"categoryName": "Sports",
+					"publishedAt": "2026-12-27T18:31:16.000Z",
+					"date": "2026-12-28",
+					"time": "00:01",
+					"excerpt": "Swashbuckling fifties from Sooryavanshi, Shreyas and Tilak power the World champion to 259 for six; the Islanders fall short despite a spirited chase; Siraj, Dube, Varun and Axar scalp two each",
+					"image": "https://th-i.thgim.com/public/incoming/pi1x9n/article71862850.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000513A.jpg"
+				},
+				{
+					"id": "58de71dfb9a8",
+					"title": "'Murder In Cold Blood Is Not Justice': Rahul Gandhi On Truck Driver's Death In Bengal 'Encounter'",
+					"url": "https://ndtv.com/india-news/murder-in-cold-blood-is-not-justice-rahul-on-truck-drivers-death-in-bengal-police-firing-12518978",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2026-12-27T18:30:09.000Z",
+					"date": "2026-12-28",
+					"time": "00:00",
+					"excerpt": "West Bengal Chief Minister Suvendu Adhikari on Saturday said that the December 23 accident in Nadia's Kaliganj was caused by \"rash driving\", while maintaining that the driver's death in a subsequent…",
+					"image": "https://c.ndtvimg.com/2026-12/vh2gcl7hu_rahul-gandhi_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
 				}
 			]
 		}
