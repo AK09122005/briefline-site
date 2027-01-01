@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updatedAt": "2027-01-01T11:38:16.771Z",
+	"updatedAt": "2027-01-01T19:03:06.333Z",
 	"days": {
 		"2026-12-20": {
 			"date": "2026-12-20",
@@ -7748,8 +7748,21 @@
 		"2027-01-01": {
 			"date": "2027-01-01",
 			"label": "Friday, 1 January 2027",
-			"updatedAt": "2027-01-01T11:38:16.771Z",
+			"updatedAt": "2027-01-01T19:03:06.333Z",
 			"items": [
+				{
+					"id": "f5534fc746d9",
+					"title": "The molecular flexibility of 'good' cholesterol offers new clues about its function in familial hypercholesterolemia",
+					"url": "https://medicalxpress.com/news/2026-12-molecular-flexibility-good-cholesterol-clues.html",
+					"source": "medicalxpress",
+					"sourceName": "Medical Xpress",
+					"category": "health",
+					"categoryName": "Health",
+					"publishedAt": "2027-01-01T14:20:02.000Z",
+					"date": "2027-01-01",
+					"time": "19:50",
+					"excerpt": "Having high blood levels of \"good\" cholesterol does not necessarily imply greater protection against cardiovascular disease. Just as important as the amount of cholesterol transported by high-density…"
+				},
 				{
 					"id": "4cab69185ba5",
 					"title": "Bank of Maharashtra receives bomb threat; Amitabh Bachchan's Jalsa, Maharashtra CM's office and Assembly also named",
@@ -7762,7 +7775,7 @@
 					"date": "2027-01-01",
 					"time": "16:58",
 					"excerpt": "The latest threat has brought renewed attention to security concerns surrounding Bachchan’s Jalsa bungalow, which has reportedly been named in several bomb threat emails since October 2026.",
-					"image": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/Mumbai_Bomb_Threat_1798802837597_WLgo_1798802841281_1TNG_57ad4eea-04e3-4475-b677-4a5dae31d7e7_68CK.jpg"
+					"image": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Mumbai_Bomb_Threat_1798802837597_WLgo_1798802841281_1TNG_57ad4eea-04e3-4475-b677-4a5dae31d7e7_68CK.jpg"
 				},
 				{
 					"id": "f6ba0efe5ac6",
@@ -8026,7 +8039,7 @@
 					"date": "2027-01-01",
 					"time": "15:45",
 					"excerpt": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
-					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1741/live/bf419110-05c8-11f2-a0fd-d55129ceb920.jpg"
+					"image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9ad6/live/9acf8c20-05d6-11f2-8284-810c579fb08b.jpg"
 				},
 				{
 					"id": "7f859df075ab",
@@ -8306,6 +8319,135 @@
 					"time": "08:32",
 					"excerpt": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027…",
 					"image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
+				}
+			]
+		},
+		"2027-01-02": {
+			"date": "2027-01-02",
+			"label": "Saturday, 2 January 2027",
+			"updatedAt": "2027-01-01T19:03:06.333Z",
+			"items": [
+				{
+					"id": "c7323d31a18f",
+					"title": "Calcifications in body tissues driven by universal pathology",
+					"url": "https://medicalxpress.com/news/2026-12-calcifications-body-tissues-driven-universal.html",
+					"source": "medicalxpress",
+					"sourceName": "Medical Xpress",
+					"category": "health",
+					"categoryName": "Health",
+					"publishedAt": "2027-01-01T19:00:08.000Z",
+					"date": "2027-01-02",
+					"time": "00:30",
+					"excerpt": "The human kidney, heart and breast are very different organs and tissue types, but all suffer from disease-associated deposits of calcium minerals, from kidney stones to heart valve stiffening to…"
+				},
+				{
+					"id": "039cce63c894",
+					"title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+					"url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+					"source": "physorg",
+					"sourceName": "Phys.org",
+					"category": "science",
+					"categoryName": "Science & Environment",
+					"publishedAt": "2027-01-01T19:00:06.000Z",
+					"date": "2027-01-02",
+					"time": "00:30",
+					"excerpt": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan…"
+				},
+				{
+					"id": "0c086f97ac59",
+					"title": "New imaging technology spots genes that shape soybean roots",
+					"url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+					"source": "physorg",
+					"sourceName": "Phys.org",
+					"category": "science",
+					"categoryName": "Science & Environment",
+					"publishedAt": "2027-01-01T19:00:04.000Z",
+					"date": "2027-01-02",
+					"time": "00:30",
+					"excerpt": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's…"
+				},
+				{
+					"id": "6b14854e303d",
+					"title": "Timing is everything in new cancer vaccine design",
+					"url": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
+					"source": "medicalxpress",
+					"sourceName": "Medical Xpress",
+					"category": "health",
+					"categoryName": "Health",
+					"publishedAt": "2027-01-01T19:00:01.000Z",
+					"date": "2027-01-02",
+					"time": "00:30",
+					"excerpt": "When it comes to training the immune system to fight cancer, slow and steady might win the race. By harnessing structural nanomedicine, Northwestern University scientists discovered that controlling…"
+				},
+				{
+					"id": "9bb47175ed35",
+					"title": "Murugan criticises TVK-led government over governance issues, accuses it of wasting taxpayers’ money",
+					"url": "https://thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-governance-issues-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2027-01-01T18:59:49.000Z",
+					"date": "2027-01-02",
+					"time": "00:29",
+					"excerpt": "He charges that Chief Minister C. Joseph Vijay is ‘dodging his responsibility’ by divesting the water supply portfolio to another Minister",
+					"image": "https://th-i.thgim.com/public/incoming/s3971l/article71880445.ece/alternates/LANDSCAPE_1200/IMG_BJP_President_L_Muru_2_1_V7CQOU83.jpg"
+				},
+				{
+					"id": "a32bcbd93f05",
+					"title": "New bus routes in Cyberabad promise services every 12 to 30 minutes",
+					"url": "https://thehindu.com/news/cities/Hyderabad/new-bus-routes-in-cyberabad-promise-services-every-12-to-30-minutes/article71880397.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2027-01-01T18:57:32.000Z",
+					"date": "2027-01-02",
+					"time": "00:27",
+					"excerpt": "New routes will connect Patancheru to RGIA via Lingampally, Nallagandla, Kokapet and Narsingi, while circular buses link Miyapur, Hitec City and Gachibowli, and electric AC buses connect Bachupally…",
+					"image": "https://th-i.thgim.com/public/news/national/telangana/jofyjx/article71880517.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%206.55.56%20PM.jpeg"
+				},
+				{
+					"id": "c6545586f788",
+					"title": "Malkajgiri Police step up drive against child labour, trafficking",
+					"url": "https://thehindu.com/news/cities/Hyderabad/malkajgiri-police-step-up-drive-against-child-labour-trafficking/article71876482.ece",
+					"source": "thehindu",
+					"sourceName": "The Hindu",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2027-01-01T18:54:11.000Z",
+					"date": "2027-01-02",
+					"time": "00:24",
+					"excerpt": "Commissioner B. Sumathi calls for coordinated rescue and rehabilitation, warns establishments of prosecution for employing children illegally",
+					"image": "https://th-i.thgim.com/public/incoming/dqf3in/article71881328.ece/alternates/LANDSCAPE_1200/_DSC4009.JPG"
+				},
+				{
+					"id": "f1753e147ed3",
+					"title": "'Ayodhya Consecration Day' Marked On Kerala Calendar, Probe Ordered After Row",
+					"url": "https://ndtv.com/india-news/ayodhya-consecration-day-marked-on-kerala-calendar-probe-ordered-after-row-12539898",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2027-01-01T18:32:32.000Z",
+					"date": "2027-01-02",
+					"time": "00:02",
+					"excerpt": "The development comes after the CPI(M) accused the Congress government of following the RSS agenda over the inclusion of the date in the official calendar.",
+					"image": "https://c.ndtvimg.com/2026-05/7ss846g8_satheesan-pti_625x300_13_May_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720"
+				},
+				{
+					"id": "58e387c7ea7d",
+					"title": "'Let Sukhbir Badal Contest': Raja Warring's Gidderbaha Gambit In Punjab Polls",
+					"url": "https://ndtv.com/india-news/ready-to-take-on-sukhbir-badal-raja-warrings-gidderbaha-challenge-in-punjab-polls-12539893",
+					"source": "ndtv",
+					"sourceName": "NDTV",
+					"category": "india",
+					"categoryName": "India",
+					"publishedAt": "2027-01-01T18:31:56.000Z",
+					"date": "2027-01-02",
+					"time": "00:01",
+					"excerpt": "Gidderbaha is more than just an Assembly constituency for Raja Warring. It has been his traditional political stronghold and the seat from which he built his electoral career.",
+					"image": "https://c.ndtvimg.com/2026-11/i98f33oo_amrinder-singh-raja-warring_625x300_17_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
 				}
 			]
 		}
